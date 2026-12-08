@@ -1,22 +1,24 @@
 # CRM Demo
 
-Demostración interactiva de un CRM web de gestión para equipos pequeños: seguimiento de contactos y clientes, tareas, KPIs con semáforo, calendario de equipo, reportes y control de acceso por roles.
+Interactive demo of a web-based CRM for small teams: contact and customer follow-up, tasks, KPIs with traffic-light status, team calendar, reports and role-based access.
 
-**Demo en línea:** https://starwave-creator.github.io/swpe-crm-demo/
+**Live demo:** https://starwave-creator.github.io/swpe-crm-demo/
 
-## Cómo probarla
+## How to try it
 
-1. Abre el enlace de arriba.
-2. Elige un usuario de prueba: Administrador, Dueño, Recepción 1, Recepción 2 o Comercial.
-3. Administrador y Dueño piden un código de verificación: `123456`.
+1. Open the link above.
+2. Pick a test user: Administrator, Owner, Front desk 1, Front desk 2 or Sales.
+3. Administrator and Owner ask for a verification code: `123456`.
 
-## Qué es y qué no es
+> The interface of the demo is in Spanish.
 
-- **No contiene datos reales.** Todos los nombres, números y textos son ficticios y el punto de partida está vacío.
-- **Todo se guarda solo en tu navegador** (almacenamiento local). No se envía nada a ningún servidor y puedes borrarlo limpiando los datos del sitio.
-- **Es un sitio estático**: no necesita instalación ni compilación. Para abrirlo en local, sirve esta carpeta con cualquier servidor estático (por ejemplo `python -m http.server`) y abre `http://localhost:8000/`. Abrir `index.html` con doble clic no funciona porque usa módulos de JavaScript.
-- Esta es una versión de demostración. El código fuente completo no se publica en este repositorio.
+## What it is and what it is not
 
-## Licencia
+- **It contains no real data.** All names, numbers and texts are fictional, and the starting point is empty.
+- **Everything is stored only in your browser** (local storage). Nothing is sent to any server, and you can wipe it by clearing the site data.
+- **It is a static site**: no installation or build step. To run it locally, serve this folder with any static server (for example `python -m http.server`) and open `http://localhost:8000/`. Opening `index.html` by double-click does not work because it uses JavaScript modules.
+- This is a demonstration build. The full source code is not published in this repository.
 
-Todos los derechos reservados. Consulta [LICENSE](LICENSE).
+## License
+
+All rights reserved. See [LICENSE](LICENSE).
